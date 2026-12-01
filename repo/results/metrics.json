@@ -1,0 +1,22 @@
+{
+ "records": 2000,
+ "fraud": 174,
+ "train": 1400,
+ "test": 600,
+ "test_fraud": 52,
+ "TP": 32,
+ "FN": 20,
+ "FP": 141,
+ "TN": 407,
+ "recall": 0.615,
+ "precision": 0.185,
+ "f1": 0.284,
+ "auc": 0.73,
+ "review_load": 0.288,
+ "fraud_in_approved": 0.047,
+ "zones": {
+  "review": 170,
+  "review_priority": 3,
+  "approve": 427
+ }
+}
